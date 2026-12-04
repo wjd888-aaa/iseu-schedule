@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-11-23T00:59:31.262Z",
+  "fetchedAt": "2026-12-04T16:14:51.464Z",
   "week": {
     "label": "23.11.2026",
     "number": 48,
-    "isCurrent": true
+    "isCurrent": false
   },
   "group": "В51ЭК5",
   "schedule": [
@@ -41,7 +41,7 @@
           "time": "12:55-14:15",
           "type": "практ",
           "subject": "зан. Методы обработки экологических данных",
-          "teacher": "доц. Сыса А.Г.",
+          "teacher": "доц. Сыса ��.Г.",
           "room": "ауд. 309, К1"
         }
       ]
@@ -65,7 +65,7 @@
       "courses": []
     }
   ],
-  "hash": "-67r000",
-  "previousHash": "5ybvrc",
+  "hash": "-58tv76",
+  "previousHash": "-67r000",
   "changed": true
 }
